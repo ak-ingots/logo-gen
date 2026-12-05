@@ -33,11 +33,16 @@ dev = [
     "black",
     "flake8",
     "flake8-pyproject",
+    "isort",
     "mypy",
 ]
 
 [tool.black]
 line-length = 88
+
+[tool.isort]
+profile = "black"
+known_local_folder = ["tests"]
 
 [tool.flake8]
 exclude = [".git", ".venv"]
