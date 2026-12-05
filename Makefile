@@ -14,8 +14,9 @@ LOGO_ARGS := --preset pyramid --az 50 --el 25 --r 750 --out final --png 128 256 
 check: lint test  ## Every check: lint + test
 
 .PHONY: lint
-lint:  ## black --check, flake8, mypy --strict
+lint:  ## black --check, isort --check, flake8, mypy --strict
 	uv run black --check --diff $(SRC)
+	uv run isort --check-only --diff $(SRC)
 	uv run flake8 $(SRC)
 	uv run mypy $(SRC)
 
@@ -27,7 +28,8 @@ test:  ## unittest
 ##@ Code
 
 .PHONY: format
-format:  ## Format code with black
+format:  ## Format code with isort and black
+	uv run isort $(SRC)
 	uv run black $(SRC)
 
 

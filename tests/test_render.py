@@ -1,14 +1,13 @@
 import unittest
-
 from pathlib import Path
 
 from logo_gen.render import (
+    C_GOLD,
     HEIGHT,
     Camera,
     Ingot,
     Level,
     Projector,
-    C_GOLD,
     build_pyramid,
     build_stack,
     layout,

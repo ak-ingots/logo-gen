@@ -17,15 +17,14 @@ the level is centred on the world vertical axis and may be rotated around it as 
 """
 
 import argparse
-import math
 import logging
+import math
 import typing as t
-
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from fontTools.ttLib import TTFont
 from fontTools.pens.basePen import BasePen
+from fontTools.ttLib import TTFont
 
 LENGTH = 140
 WIDTH = 66
